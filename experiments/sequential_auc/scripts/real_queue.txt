@@ -1,0 +1,13 @@
+Ausgrid --set A
+ECL --set A
+Ausgrid --set A --null 1
+ECL --set A --null 1
+London --set A --null 1
+Ausgrid --set B --no-rhr
+ECL --set B --no-rhr
+London --set B --no-rhr
+Ausgrid --set A --strict 0 --no-rhr
+ECL --set A --strict 0 --no-rhr
+London --set A --strict 0 --no-rhr
+Ausgrid --set A --null 2
+London --set A --null 2

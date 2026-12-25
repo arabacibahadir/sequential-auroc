@@ -1,0 +1,92 @@
+{
+ "real": {
+  "ECL": {
+   "eval_weeks": [
+    69,
+    109
+   ],
+   "train_weeks": [
+    28,
+    68
+   ],
+   "m_list": [
+    4,
+    8,
+    12,
+    26
+   ],
+   "lag": 16,
+   "shifts": [
+    13,
+    52
+   ],
+   "block_shift": 52
+  },
+  "Ausgrid": {
+   "eval_weeks": [
+    64,
+    104
+   ],
+   "train_weeks": [
+    28,
+    63
+   ],
+   "m_list": [
+    4,
+    8,
+    12,
+    26
+   ],
+   "lag": 16,
+   "shifts": [
+    13,
+    52
+   ],
+   "block_shift": 52
+  },
+  "London": {
+   "eval_weeks": [
+    36,
+    52
+   ],
+   "train_weeks": [
+    20,
+    35
+   ],
+   "m_list": [
+    4,
+    8,
+    12
+   ],
+   "lag": 8,
+   "shifts": [
+    13
+   ],
+   "block_shift": 13
+  }
+ },
+ "naive_feature_sets": [
+  "F0",
+  "F1",
+  "F2",
+  "F3m4",
+  "F3m8",
+  "F3m12",
+  "F3m26",
+  "F4",
+  "F7"
+ ],
+ "rhr_feature_sets": [
+  "F1",
+  "F2",
+  "F3m4",
+  "F3m12",
+  "F4",
+  "F7"
+ ],
+ "kinds": [
+  "lr",
+  "hgb",
+  "mlp"
+ ]
+}
